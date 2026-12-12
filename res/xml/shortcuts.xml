@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="add_expense"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_add"
+        android:shortcutLongLabel="@string/shortcut_add_long">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="com.instinct.masareef"
+            android:targetClass="com.instinct.masareef.AddExpenseActivity" />
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="card"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_card"
+        android:shortcutLongLabel="@string/shortcut_card_long">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="com.instinct.masareef"
+            android:targetClass="com.instinct.masareef.MainActivity">
+            <extra android:name="tab" android:value="1" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="report"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_report"
+        android:shortcutLongLabel="@string/shortcut_report_long">
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="com.instinct.masareef"
+            android:targetClass="com.instinct.masareef.ReportsActivity" />
+    </shortcut>
+</shortcuts>

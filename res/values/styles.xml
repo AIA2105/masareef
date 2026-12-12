@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#4F46E5</item>
+        <item name="android:colorPrimaryDark">#3F38C9</item>
+        <item name="android:colorAccent">#4F46E5</item>
+        <item name="android:windowBackground">#F4F5F9</item>
+        <item name="android:statusBarColor">#F4F5F9</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:textColorHint">#8A93A5</item>
+    </style>
+
+    <!-- the same app in the dark palette. The framework's own surfaces (dialogs, the date
+         picker, toasts, the default colours of a field) take their colours from here, so a dark
+         screen never opens a white dialog or a black caret. -->
+    <style name="AppTheme.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#4F46E5</item>
+        <item name="android:colorPrimaryDark">#0F1218</item>
+        <item name="android:colorAccent">#8B8CF8</item>
+        <item name="android:windowBackground">#0F1218</item>
+        <item name="android:statusBarColor">#0F1218</item>
+        <item name="android:navigationBarColor">#0F1218</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:forceDarkAllowed">false</item>
+        <item name="android:textColorPrimary">#ECEDF2</item>
+        <item name="android:textColorSecondary">#9AA3B2</item>
+        <item name="android:textColorHint">#8891A2</item>
+        <item name="android:windowContentTransitions">true</item>
+    </style>
+</resources>

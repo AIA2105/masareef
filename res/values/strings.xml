@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مصاريفي</string>
+    <string name="shortcut_add">مصروف جديد</string>
+    <string name="shortcut_add_long">سجّل مصروف بسرعة</string>
+    <string name="shortcut_card">سداد الكارت</string>
+    <string name="shortcut_card_long">افتح صفحة الكارت وسدّد</string>
+    <string name="shortcut_report">التقرير الشهري</string>
+    <string name="shortcut_report_long">شوف شهرك كامل</string>
+    <string name="widget_name">المتاح ليك</string>
+</resources>

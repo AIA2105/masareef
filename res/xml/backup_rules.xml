@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  What Android is allowed to copy into the user's own cloud backup.
+  The database is his history, so it is included. Reports and cached restore files are not.
+  A restore that comes back from an older build is migrated by onUpgrade; a restore from a
+  newer build is refused by the in-app restore path, which checks the file's schema first.
+-->
+<full-backup-content>
+    <include domain="database" path="masareef.db" />
+    <exclude domain="cache" path="." />
+    <exclude domain="file" path="reports" />
+</full-backup-content>
